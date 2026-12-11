@@ -1,5 +1,5 @@
 {
-	"name": "DelimitedText2",
+	"name": "ds_adls_csv_dynamic",
 	"properties": {
 		"linkedServiceName": {
 			"referenceName": "adls_csv_to_sql_table",
